@@ -1,4 +1,4 @@
-Company Event Management System
+ Event Management System
 
 1. Project Overview
 
